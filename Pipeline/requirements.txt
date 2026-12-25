@@ -1,0 +1,4 @@
+-r ../Public/requirements.txt
+PyMuPDF>=1.24
+Pillow>=10
+XlsxWriter>=3.1

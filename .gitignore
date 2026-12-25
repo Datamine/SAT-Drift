@@ -37,3 +37,20 @@
 !/Public/data/rewrite_checks.csv
 !/Public/data/structured.csv
 !/Public/data/ten.csv
+
+# Reviewed replication sources and position metadata only. Keep .runs/ private.
+!/Pipeline/
+!/Pipeline/README.md
+!/Pipeline/requirements.txt
+!/Pipeline/forms.csv
+!/Pipeline/positions.csv
+!/Pipeline/client.py
+!/Pipeline/grading.py
+!/Pipeline/pairs.py
+!/Pipeline/prompts.py
+!/Pipeline/reports.py
+!/Pipeline/scoring.py
+!/Pipeline/solve.py
+!/Pipeline/sources.py
+!/Pipeline/study.py
+!/Pipeline/test_study.py

@@ -4,17 +4,22 @@ How often did Qwen3-14B solve selected questions from 1995–2023 under fixed ge
 
 SAT® is a registered trademark of the College Board. This independent project has no affiliation with or endorsement from the College Board.
 
+## Two ways to reproduce the study
+
+- **Recalculate the published results** with the [five notebooks](#read-the-results) and recorded grades in [Public/](Public/). This works offline after setup.
+- **Run a new experiment** with [the pipeline and instructions](Pipeline/README.md). The scripts cover input checks, PDF transcription, independent answer checks, filtering, rewrites, model calls, grading, scoring, spreadsheet export and notebook generation. Start with the offline synthetic test. Live runs require your own authorized materials and API access.
+
 ## What is distributed
 
 | Material | Included in this repository | Kept private |
 | --- | --- | --- |
-| Exam coverage | Form labels, years, question counts and selection summaries | Exam PDFs, scans, page images and transcripts |
+| Exam coverage | Form labels, page ranges, question positions, counts and selection summaries | Exam PDFs, scans, page images and transcripts |
 | Question pairs | Study IDs, topics, response formats and rewrite checks | Original and rewritten questions, answer options, keys and validation text |
-| Model runs | Correctness, grading categories, token counts and experiment settings | Prompts, model answers, reasoning traces and raw API logs |
+| Model runs | Correctness, grading categories, token counts and experiment settings | Prompts containing actual questions, model answers, reasoning traces and raw API logs |
 | Scoring | Aggregate estimates by era and assumptions about skipped questions | Form-level conversion tables and scoring sheets |
-| Analysis | Five runnable notebooks with figures, 20 CSV files and Python dependencies | Private notebooks with embedded source data, workbooks, download tools and processing scripts |
+| Analysis | Five runnable notebooks, 20 results CSVs, pipeline scripts, prompt templates, metadata and tests | Private notebooks with embedded data, workbooks, source URLs, correction records and historical working files |
 
-We omit test materials and close rewrites to avoid redistributing exam content. You can recompute accuracy, correlations, confidence intervals and trends from the recorded grades. Repeating transcription, rewriting, inference or grading requires the underlying material. The scoring analysis starts from aggregate estimates, so you cannot independently reconstruct the original conversion tables from this release.
+We omit test materials and close rewrites to avoid redistributing exam content. You can recompute accuracy, correlations, confidence intervals and trends from the recorded grades. The public implementation combines the original methods into a new workflow. Repeating transcription, rewriting, inference or grading requires the underlying material. Fresh model calls and local corrections can change the sample and results. The scoring analysis starts from aggregate estimates, so you cannot independently reconstruct the original conversion tables from this release.
 
 Please keep exam material out of issues, pull requests and attachments.
 
@@ -53,4 +58,4 @@ Open a notebook and run all cells from the `Public/` directory. All five analyse
 
 ## Updating the release
 
-The root [`.gitignore`](.gitignore) allows only the files listed for publication. Keep the public notebooks in `Public/` separate from private working copies. Before committing, review the staged files and inspect notebook outputs and metadata. The ignore rules check filenames only and cannot detect private content written into an allowed file.
+Private experiment files go under `.runs/`. The root [`.gitignore`](.gitignore) allows only the files listed for publication. Keep the public notebooks in `Public/` separate from private working copies. Before committing, review the staged files and inspect notebook outputs and metadata. The ignore rules check filenames only and cannot detect private content written into an allowed file.
