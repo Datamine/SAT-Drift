@@ -1,0 +1,9 @@
+budget,protocol,trials,invalid,correct,over_cap
+128,original,48,1,40,0
+128,strict,48,0,33,0
+256,original,48,4,37,3
+256,strict,48,0,42,0
+512,original,48,4,44,1
+512,strict,48,0,44,0
+All,original,144,9,121,4
+All,strict,144,0,119,0

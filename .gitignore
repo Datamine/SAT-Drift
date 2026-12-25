@@ -1,0 +1,39 @@
+# Public release only. Ignore every new path unless it is explicitly listed.
+# This excludes the exam archive, transcripts, original and rewritten questions,
+# raw logs, reference tables, workbooks, ZIPs, private scripts and local settings.
+# The root notebooks contain private embedded data. Never copy them over Public/.
+*
+!/.gitignore
+!/README.md
+!/Public/
+!/Public/data/
+
+# Reviewed notebooks and dependencies
+!/Public/01_SAT_Math.ipynb
+!/Public/02_Methodology.ipynb
+!/Public/03_Supplementary_Experiments.ipynb
+!/Public/04_SAT_Era_Trends.ipynb
+!/Public/05_SAT_Scoring.ipynb
+!/Public/requirements.txt
+
+# Reviewed study results only. Do not allow all CSVs or all of Public/data/.
+!/Public/data/attempts.csv
+!/Public/data/calibration.csv
+!/Public/data/choices.csv
+!/Public/data/coverage.csv
+!/Public/data/cross.csv
+!/Public/data/direct.csv
+!/Public/data/effect.csv
+!/Public/data/era_estimates.csv
+!/Public/data/first.csv
+!/Public/data/forms.csv
+!/Public/data/items.csv
+!/Public/data/membership.csv
+!/Public/data/panel.csv
+!/Public/data/plain.csv
+!/Public/data/prompt.csv
+!/Public/data/replication.csv
+!/Public/data/review.csv
+!/Public/data/rewrite_checks.csv
+!/Public/data/structured.csv
+!/Public/data/ten.csv
